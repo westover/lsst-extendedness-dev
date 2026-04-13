@@ -28,7 +28,7 @@ dependencies = [
 
     # Kafka & Serialization
     "confluent-kafka>=2.3.0",
-    "fastavro>=1.9.0",
+    "fastavro>=1.12.1",
 
     # Data Processing
     "pandas>=2.1.0",
